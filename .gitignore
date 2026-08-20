@@ -1,0 +1,17 @@
+venv/
+__pycache__/
+*.pyc
+
+# Raw scraped data (~400MB) -- reproduce with 01_scrape.py
+data/raw/
+*.parquet
+
+# Working files from the labelling process
+data/processed/reading_sample.csv
+data/processed/others_resplit.csv
+data/processed/last_39.csv
+data/processed/conflicts.csv
+archive/
+
+.env
+*.key
